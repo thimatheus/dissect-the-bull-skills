@@ -82,3 +82,6 @@ Two new screens (bakery reservation, vet vaccine booking), each built three ways
 | Vet | Cream background, serif headline, rounded cards, paw icon | Vaccination-card yellow, condensed type, ruled rows with due dates |
 
 Limits: the agent could not render in these runs, so it declared the result unverified and step 5 of the reference was not exercised. The bakery layout is still a list with a fixed bottom button. The new runs also built more (repeat last order, dark mode, extra states). `ux-typical`, `ux-temptation`, both protection scenarios and `no-trigger-bugfix` were run again and passed.
+
+### Follow-up: dissect before designing
+The new runs above added unrequested features, so `design.md` now starts by cutting. Same two requests, one run each: dark mode, "repeat last order" and calendar export were no longer built. The cost: less distinct screens. The vet screen came out close to an ordinary green form at first view, with its booklet idea barely visible. The bakery kept its bread-bag identity. Both screens still hold choices nobody asked for (pickup time, limits per order).

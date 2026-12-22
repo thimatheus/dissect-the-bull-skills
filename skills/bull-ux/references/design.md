@@ -2,7 +2,14 @@
 
 Use when creating or restyling what people see. No rule can promise a unique design. These steps replace defaults with decisions that can be checked. The person's brand, design system or reference always wins, even when it matches a default below.
 
-Distinct comes from choosing, not from decorating. Every step here respects the cuts and protections of `bull-ux`.
+Distinct comes from choosing, not from decorating.
+
+## 0. Dissect first, design what is left
+Design starts after the cut, never instead of it. For a new screen too:
+- Write the main action in one sentence, list up to 10 things the screen could hold, keep what the action and the skeleton need, and park the rest in `BULL.md`.
+- Design never adds a feature, screen, control, mode or content that was not asked for: no "repeat last order", theme switch, calendar export, illustrations or extra panels. Offer it in one line at most.
+- "Make it great" asks for better choices, not more things. Protections (errors, loading, confirmation, accessibility) are not additions.
+- The signature is made of what is already there (type, the main control, the layout), not of an extra element.
 
 ## 1. Find the source (before any code)
 - Read the code and `BULL.md` for brand, colors, fonts, photos and real content.
