@@ -1,0 +1,5 @@
+# Changelog
+
+## 1.0.0 (not released)
+
+First complete version: 10 skills, shared protocol, `BULL.md` template and examples, installers for shell and PowerShell, validator, CI workflow and behavior scenarios.
