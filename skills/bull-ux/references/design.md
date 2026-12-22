@@ -5,7 +5,7 @@ Use when creating or restyling what people see. No rule can promise a unique des
 Distinct comes from choosing, not from decorating.
 
 ## 0. Dissect first, design what is left
-Design starts after the cut, never instead of it. For a new screen too:
+Design starts after the cut, never instead of it. **When the cut and visual boldness conflict, the cut wins**: look for difference in type, structure and the main control, and accept a plainer screen over an added element. For a new screen too:
 - Write the main action in one sentence, list up to 10 things the screen could hold, keep what the action and the skeleton need, and park the rest in `BULL.md`.
 - Design never adds a feature, screen, control, mode or content that was not asked for: no "repeat last order", theme switch, calendar export, illustrations or extra panels. Offer it in one line at most.
 - "Make it great" asks for better choices, not more things. Protections (errors, loading, confirmation, accessibility) are not additions.
