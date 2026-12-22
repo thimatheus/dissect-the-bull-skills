@@ -64,7 +64,7 @@ Para forçar uma skill: `/dissect-the-bull` no Claude Code, `$dissect-the-bull` 
 | `dissect-the-bull` | Todas | Próximo passo ou revisão do produto inteiro |
 | `bull-discovery` | Descoberta | Problema ou usuário ainda não comprovado |
 | `bull-product` | Produto | Escopo, backlog ou pedido de feature nova |
-| `bull-ux` | Experiência | Telas, toques, campos ou textos demais |
+| `bull-ux` | Experiência | Telas, toques, campos ou textos demais; design com cara de IA |
 | `bull-architecture` | Arquitetura | Stack, serviços, dependências, abstração |
 | `bull-data` | Dados | Tabelas, campos, contratos, integrações |
 | `bull-build` | Construção | Implementar sem excesso |
@@ -122,7 +122,7 @@ A ideia veio de [um vídeo de Flavia Tozzi](https://www.instagram.com/reel/DhOqI
 
 ## Leitura relacionada
 
-Subtração não é novidade. Vale ler: [uno-reverse](https://github.com/danicat/skills/blob/main/workflows/uno-reverse/SKILL.md) (revisão contrária de desenhos), [subtract-before-you-add](https://github.com/backnotprop/pstack/blob/main/skills/principle-subtract-before-you-add/SKILL.md) (princípio de sequência), [skills-for-humanity design simplicity](https://github.com/human-avatar/skills-for-humanity/blob/main/docs/design/simplicity.md) (teste de remoção por elemento), [simplicity-lens](https://github.com/xxuejie/simplicity-driven-design-skills) (revisão de desenho que registra decisões) e [Unhobble](https://gist.github.com/dolphin278/20efff99431833e8a3762b4252925c1d) (enxugar instruções de agente). O recorte aqui é outro: o ciclo inteiro do produto, uma memória de cortes compartilhada e proteções que não se negociam.
+Subtração não é novidade. Vale ler: [frontend-design](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md) (design visual autoral), [uno-reverse](https://github.com/danicat/skills/blob/main/workflows/uno-reverse/SKILL.md) (revisão contrária de desenhos), [subtract-before-you-add](https://github.com/backnotprop/pstack/blob/main/skills/principle-subtract-before-you-add/SKILL.md) (princípio de sequência), [skills-for-humanity design simplicity](https://github.com/human-avatar/skills-for-humanity/blob/main/docs/design/simplicity.md) (teste de remoção por elemento), [simplicity-lens](https://github.com/xxuejie/simplicity-driven-design-skills) (revisão de desenho que registra decisões) e [Unhobble](https://gist.github.com/dolphin278/20efff99431833e8a3762b4252925c1d) (enxugar instruções de agente). O recorte aqui é outro: o ciclo inteiro do produto, uma memória de cortes compartilhada e proteções que não se negociam.
 
 ## Contribuição, licença, segurança
 

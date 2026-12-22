@@ -1,6 +1,6 @@
 ---
 name: bull-ux
-description: "Use before changing screens, flows or copy to simplify a UI or reduce clicks and fields, and whenever asked to add menus, carousels, popups or animations, make a page look premium, or remove labels or confirmations. PT: simplificar a tela, reduzir cliques, muitos botões, adicionar carrossel ou animação, deixar mais premium, tirar rótulos, remover confirmação. Not for deciding which product features exist (use bull-product) or styling bugs."
+description: "Use before changing or creating screens, flows or copy: simplify a UI, reduce clicks and fields, design a page that does not look AI-generated, or when asked to add menus, carousels, popups or animations, look premium, or remove labels or confirmations. PT: simplificar a tela, reduzir cliques, criar o design, não parecer feito por IA, adicionar carrossel ou animação, deixar mais premium, tirar rótulos, remover confirmação. Not for deciding which product features exist (use bull-product) or styling bugs."
 license: MIT
 ---
 
@@ -46,10 +46,11 @@ No secrets or unneeded personal data. Past about 200 lines, move old history to 
 3. Cut fur first (duplicates, decoration, self-evident text), then fat (menus, modals, options), then shorten muscle (steps, fields, defaults).
 4. Merge pages when it helps the person find what matters. Keep separate what the content truly separates. Do not force one page. Preserve or redirect public URLs.
 5. Walk the new flow as the person, including empty, loading, error and success states. Count again: the "after".
-6. Test keyboard and screen reader access to whatever changed, or state that it was not tested.
+6. When you create or restyle anything visible, follow [references/design.md](references/design.md): write the design direction before code, reject generic defaults, render and check.
+7. Test keyboard and screen reader access to whatever changed, or state that it was not tested.
 
 ## Outputs
-Main flow in text or prototype, before and after counts, cuts in `BULL.md`.
+Main flow in text or prototype, before and after counts, design direction when anything visible changed, screenshots or a note that it was not rendered, cuts in `BULL.md`.
 
 ## Typical cuts
 Duplicated menu, button competing with the main action, unneeded modal, text explaining the obvious, decorative empty state, animation with no function, fields that can be defaulted or asked later, carousels, popups, badges.
@@ -58,11 +59,11 @@ Duplicated menu, button competing with the main action, unneeded modal, text exp
 Accessibility (labels, contrast, focus order, target size, text alternatives), clear error messages with a way out, confirmation or undo for destructive actions, a way back, price and terms before commitment, consent. Refuse to remove these for looks; if the person insists, require a recorded decision naming the risk and who is excluded or exposed.
 
 ## Signs of excess
-Two primary buttons on one screen. A tour needed to explain the interface. The same link in header, sidebar and footer. A confirmation for a harmless action.
+Two primary buttons on one screen. A tour needed to explain the interface. The same link in header, sidebar and footer. A confirmation for a harmless action. A screen that would serve any other business with the name swapped.
 
 ## Before and after
 Before: home, catalog, product, cart, checkout: 9 taps, 6 fields.
 After: one list with quantity steppers and a confirm bar: 3 taps, 0 fields for a returning customer.
 
 ## Exit criterion
-The main action completes with a counted before and after, all states handled, protections intact, cuts recorded.
+The main action completes with a counted before and after, all states handled, protections intact, cuts recorded. For visible changes, also: direction written, every remaining default justified, and the screen checked rendered or declared unverified.

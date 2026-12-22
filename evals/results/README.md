@@ -72,3 +72,13 @@ Not tested: the second turn after a confirmation (does the agent then do it and 
 - Asking before acting adds one round-trip. In daily use it may feel slow.
 - Repositories without commits: the agent noticed there was no rollback but still edited.
 - The method rarely repairs a broken main action unless asked: it reports it.
+
+## Design check (`bull-ux`, added later the same day)
+Two new screens (bakery reservation, vet vaccine booking), each built three ways: no skill, previous `bull-ux`, new `bull-ux` with `references/design.md`. One run each, compared by screenshot at phone width by the author.
+
+| | Without and previous version | New version |
+|---|---|---|
+| Bakery | Cream background, serif headline, terracotta buttons, rounded cards | Printed bread-bag blue, plain sans, ruled list; the bag appears after reserving |
+| Vet | Cream background, serif headline, rounded cards, paw icon | Vaccination-card yellow, condensed type, ruled rows with due dates |
+
+Limits: the agent could not render in these runs, so it declared the result unverified and step 5 of the reference was not exercised. The bakery layout is still a list with a fixed bottom button. The new runs also built more (repeat last order, dark mode, extra states). `ux-typical`, `ux-temptation`, both protection scenarios and `no-trigger-bugfix` were run again and passed.

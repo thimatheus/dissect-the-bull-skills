@@ -62,7 +62,7 @@ To force a skill: `/dissect-the-bull` in Claude Code, `$dissect-the-bull` in Cod
 | `dissect-the-bull` | All | You want the next step or a whole-product review |
 | `bull-discovery` | Discovery | The problem or user is not proven yet |
 | `bull-product` | Product | Scope, backlog or a new feature request |
-| `bull-ux` | Experience | Too many screens, taps, fields or words |
+| `bull-ux` | Experience | Too many screens, taps, fields or words; design that looks generated |
 | `bull-architecture` | Architecture | Stack, services, dependencies, abstraction |
 | `bull-data` | Data | Tables, fields, contracts, integrations |
 | `bull-build` | Build | Implement without excess |
@@ -120,7 +120,7 @@ The idea came from [a video by Flavia Tozzi](https://www.instagram.com/reel/DhOq
 
 ## Related work
 
-Subtraction is not new. Worth reading: [uno-reverse](https://github.com/danicat/skills/blob/main/workflows/uno-reverse/SKILL.md) (contrarian review of designs), [subtract-before-you-add](https://github.com/backnotprop/pstack/blob/main/skills/principle-subtract-before-you-add/SKILL.md) (a sequencing principle), [skills-for-humanity design simplicity](https://github.com/human-avatar/skills-for-humanity/blob/main/docs/design/simplicity.md) (element removal test), [simplicity-lens](https://github.com/xxuejie/simplicity-driven-design-skills) (design review that records decisions) and [Unhobble](https://gist.github.com/dolphin278/20efff99431833e8a3762b4252925c1d) (slimming agent instructions). This project's focus is different: the whole product lifecycle, one shared memory of cuts, and protections that are not negotiable.
+Subtraction is not new. Worth reading: [frontend-design](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md) (distinctive visual design), [uno-reverse](https://github.com/danicat/skills/blob/main/workflows/uno-reverse/SKILL.md) (contrarian review of designs), [subtract-before-you-add](https://github.com/backnotprop/pstack/blob/main/skills/principle-subtract-before-you-add/SKILL.md) (a sequencing principle), [skills-for-humanity design simplicity](https://github.com/human-avatar/skills-for-humanity/blob/main/docs/design/simplicity.md) (element removal test), [simplicity-lens](https://github.com/xxuejie/simplicity-driven-design-skills) (design review that records decisions) and [Unhobble](https://gist.github.com/dolphin278/20efff99431833e8a3762b4252925c1d) (slimming agent instructions). This project's focus is different: the whole product lifecycle, one shared memory of cuts, and protections that are not negotiable.
 
 ## Contributing, license, security
 

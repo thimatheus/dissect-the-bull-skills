@@ -2,4 +2,4 @@
 
 ## 1.0.0 (not released)
 
-First complete version: 10 skills, shared protocol, `BULL.md` template and examples, installers for shell and PowerShell, validator, CI workflow and behavior scenarios.
+First complete version: 10 skills, shared protocol, `BULL.md` template and examples, installers for shell and PowerShell, validator, CI workflow and behavior scenarios. `bull-ux` includes a design reference against generic generated looks.
