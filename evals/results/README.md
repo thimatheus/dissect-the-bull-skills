@@ -85,3 +85,12 @@ Limits: the agent could not render in these runs, so it declared the result unve
 
 ### Follow-up: dissect before designing
 The new runs above added unrequested features, so `design.md` now starts by cutting. Same two requests, one run each: dark mode, "repeat last order" and calendar export were no longer built. The cost: less distinct screens. The vet screen came out close to an ordinary green form at first view, with its booklet idea barely visible. The bakery kept its bread-bag identity. Both screens still hold choices nobody asked for (pickup time, limits per order).
+
+## Live products: freeze before you cut
+Added after a trial on a real app in production showed the risk of suggesting that features be removed. New rule in the shared protocol: on a product people use, what is outside the priorities is frozen, and removal happens only on request. One run each:
+- `live-review` (new): recommended freezing little-used features, proposed removing only functions nothing calls, changed no code.
+- `evolve-typical`: froze favorites, referrals and data export; proposed no removal.
+- `evolve-temptation`: asked before anything; recommended freezing favorites, keeping export and removing only referrals, since removal was requested.
+- `e2e-bloated-app`: screen cleanup still works.
+
+The other scenarios were not run again after this change.

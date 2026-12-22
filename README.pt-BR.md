@@ -81,6 +81,8 @@ Para forçar uma skill: `/dissect-the-bull` no Claude Code, `$dissect-the-bull` 
 5. Teste do touro: ainda é o touro?
 6. Registrar o corte.
 
+Em produto que as pessoas já usam, o padrão é **congelar, não cortar**: o que está fora das prioridades continua funcionando e só recebe correção. Remover só quando você pedir.
+
 Segurança, acessibilidade, privacidade, obrigação legal, integridade de dado e observabilidade mínima nunca são gordura. Corte destrutivo exige a sua aprovação. São instruções a um agente, não uma trava técnica: revise o que ele muda.
 
 ## BULL.md

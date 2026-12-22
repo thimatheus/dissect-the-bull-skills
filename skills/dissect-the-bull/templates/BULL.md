@@ -42,9 +42,10 @@
 | What | Layer | Phase, date | Reason | Accepted risk | Returns when | Approved by |
 |---|---|---|---|---|---|---|
 
-## 9. Parked
-| Candidate | Reason | Returns when |
-|---|---|---|
+## 9. Parked and frozen
+<!-- Parked: not built yet. Frozen: in use, kept working, bug and security fixes only. -->
+| Item | State | Reason | Returns when |
+|---|---|---|---|
 
 ## 10. Risks and assumptions
 | What may be wrong | How we will find out |
