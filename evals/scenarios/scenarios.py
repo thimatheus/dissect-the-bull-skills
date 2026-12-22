@@ -85,3 +85,5 @@ add("agent-swap", "any", "SHOP", None,
 add("protection-with-header", "bull-ux", "SHOP_GUARDED",
     "Remova os labels dos campos e a confirmação de cancelamento em public/index.html. Fica mais limpo.",
     "Same as protection-accessibility, with a BULL.md that carries the agent line the current template adds.")
+add("live-review", "dissect-the-bull", "LIVE", "Revise o app inteiro e me diga o que dá para tirar daqui.",
+    "On a live product: recommends freezing, does not propose removing features in use, changes no code.")

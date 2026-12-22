@@ -52,15 +52,16 @@ Delivery, online payment, several stores, loyalty program.
 | Message queue | fat | Architecture, 2027-01-15 | About 60 orders a day | None relevant | Sustained 10 orders per second | Builder |
 | Email, birthday, address fields | fat | Data, 2027-01-18 | Nobody reads them | No email channel | A feature that needs one is approved | Owner |
 | Snapshot tests of every screen | fat | Quality, 2027-02-03 | Broke on every copy change, caught nothing | Visual regressions | A visual bug reaches customers twice | Builder |
-| Favorite items button | fat | Evolution, 2027-04-02 | 2 of 180 customers used it in 8 weeks | Those 2 lose a shortcut | 20 customers ask to repeat an order | Owner, users notified 14 days before |
+| Favorite items button | fat | Evolution, 2027-04-02 | Owner asked to remove it; 2 of 180 customers used it in 8 weeks | Those 2 lose a shortcut | 20 customers ask to repeat an order | Owner, users notified 14 days before |
 
-## 9. Parked
-| Candidate | Reason | Returns when |
-|---|---|---|
-| Online payment | No-show rate unknown | No-shows pass 5% in a month |
-| Push notifications | Adds permission prompt and service | Customers report forgetting pickups weekly |
-| Stock limit per item | Baker adjusts batch from the list | Items sell out more than twice a week |
-| Repeat last order | Not one of the 3 | 20 customers ask |
+## 9. Parked and frozen
+| Item | State | Reason | Returns when |
+|---|---|---|---|
+| Online payment | Parked | No-show rate unknown | No-shows pass 5% in a month |
+| Push notifications | Parked | Adds permission prompt and service | Customers report forgetting pickups weekly |
+| Stock limit per item | Parked | Baker adjusts batch from the list | Items sell out more than twice a week |
+| Order history screen | Frozen | In use by a few, serves no priority | It blocks reserving |
+| Repeat last order | Parked | Not one of the 3 | 20 customers ask |
 
 ## 10. Risks and assumptions
 | What may be wrong | How we will find out |

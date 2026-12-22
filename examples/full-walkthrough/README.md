@@ -61,7 +61,8 @@ Each step shows the request, what was cut, what was protected and what changed i
 
 ## 9. Evolution — `bull-evolve`
 **Data, 8 weeks:** reserve 171 of 180 customers, favorites 2, export of personal data 1, no-shows 3%.
-**Retired:** favorites, with 14 days' notice and owner approval.
+**Frozen:** order history, little used, keeps working.
+**Retired:** favorites, only because the owner asked, with 14 days' notice.
 **Kept despite low use:** data export (legal).
 **Parked stays parked:** payment, since no-shows are below 5%.
 **BULL.md:** cut row, metrics with real values, next review 2027-05-01.
