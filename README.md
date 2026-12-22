@@ -110,7 +110,7 @@ Known limits:
 - Installing to both folders may show duplicates in agents that read both. Use `--agent` to pick one.
 - Codex, Gemini and Claude Code limit how much skill description text they load. With many other skills installed, some may be shortened or dropped.
 - Gemini CLI asks for consent when it activates a skill.
-- The Windows installer was tested with PowerShell 7 on Linux, not on Windows.
+- `install.ps1` passes in CI on Windows, with PowerShell 7 and Windows PowerShell 5.1.
 
 Other installers (`npx skills add`, `gh skill install`) can read this layout, but their behavior with this repository is not verified from GitHub.
 
