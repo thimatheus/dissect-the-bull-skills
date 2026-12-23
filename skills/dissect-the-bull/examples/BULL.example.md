@@ -11,12 +11,12 @@ Customers on their phones, at night, 2 to 5 times a week, often one-handed. The 
 ## 3. Main action
 Reserve items for tomorrow.
 
-## 4. Three priorities
-1. Reserve in under 30 seconds.
-2. The baker sees one correct production list.
-3. No reservation is silently lost.
-
-Criterion: each one breaks the essence if it fails.
+## 4. Priorities
+| # | Priority | Done when | Why this one |
+|---|---|---|---|
+| 1 | The baker's list matches what is baked | Two weeks with no list error | A wrong list breaks the essence |
+| 2 | Customers pick up what they reserve | Uncollected below 2% for a month (now 3%) | Waste is the baker's main cost |
+| 3 | open | | Nothing has enough evidence yet |
 
 ## 5. Out of scope
 Delivery, online payment, several stores, loyalty program.
@@ -80,4 +80,5 @@ Delivery, online payment, several stores, loyalty program.
 | 2027-01-05 | Discovery | Audience narrowed to regulars | Owner |
 | 2027-01-12 | Product, Experience | Cycle scope set; three screens became one | Owner |
 | 2027-02-10 | Release | First release; restore tested | Builder |
+| 2027-04-02 | Evolution | Priority met and closed: reserve in under 30 seconds (22 s). Slot 3 left open | Owner |
 | 2027-04-02 | Evolution | Favorites retired; payment stays parked (no-shows 3%) | Owner |

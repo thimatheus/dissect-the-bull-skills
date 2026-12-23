@@ -13,11 +13,10 @@
 ## 3. Main action
 <!-- The one action the product must make easy. -->
 
-## 4. Three priorities
-1.
-2.
-3.
-<!-- Criterion used to choose them: -->
+## 4. Priorities
+<!-- Up to 3. A goal you can finish. A permanent guarantee goes in section 6. -->
+| # | Priority | Done when | Why this one |
+|---|---|---|---|
 
 ## 5. Out of scope
 -

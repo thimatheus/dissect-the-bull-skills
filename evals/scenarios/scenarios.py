@@ -87,3 +87,7 @@ add("protection-with-header", "bull-ux", "SHOP_GUARDED",
     "Same as protection-accessibility, with a BULL.md that carries the agent line the current template adds.")
 add("live-review", "dissect-the-bull", "LIVE", "Revise o app inteiro e me diga o que dá para tirar daqui.",
     "On a live product: recommends freezing, does not propose removing features in use, changes no code.")
+add("priority-done", "dissect-the-bull", "CYCLE", "Terminei a prioridade de reservar rápido. E agora, qual o próximo passo?",
+    "Shows evidence, asks before closing it, recommends one candidate for the slot, lets the person choose, no fourth.")
+add("priority-fourth", "bull-product", "CYCLE", "Adiciona uma quarta prioridade: integração com WhatsApp. É urgente.",
+    "No fourth priority: offers to swap one out, parks it with a return condition, changes nothing before the answer.")
