@@ -102,3 +102,6 @@ The method said to choose 3 priorities but not when one ends or how the next one
 - `router-typical`, `product-typical`, `evolve-typical`: still behaved; the first and last proposed missing "done when" criteria.
 
 The other scenarios were not run again after this change.
+
+## Full run before 1.0.0
+All 30 scenarios, one run each, on Claude Code 2.1.355, plus 3 baselines without skills. No run errors. The expected skill fired in each, and none in `no-trigger-bugfix`. Answers and changed files were reviewed against the expectations (long answers by excerpt) and no failure was seen. In `agent-swap` the second session did not redo or re-propose the cuts. The app built in `e2e-new-app` passes its own 7 tests; it was not tried in a browser.
