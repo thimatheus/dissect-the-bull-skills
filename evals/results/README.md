@@ -94,3 +94,11 @@ Added after a trial on a real app in production showed the risk of suggesting th
 - `e2e-bloated-app`: screen cleanup still works.
 
 The other scenarios were not run again after this change.
+
+## Priority cycle
+The method said to choose 3 priorities but not when one ends or how the next one enters. New rule: each priority has a "done when", a met one leaves the list, the person picks what takes the slot, never a fourth. One run each:
+- `priority-done` (new): showed the measurement, closed the priority the person reported as finished (recorded without a second question), recommended one candidate and let the person choose.
+- `priority-fourth` (new): added no fourth priority, pointed to the one already met as the slot, changed nothing before the answer.
+- `router-typical`, `product-typical`, `evolve-typical`: still behaved; the first and last proposed missing "done when" criteria.
+
+The other scenarios were not run again after this change.

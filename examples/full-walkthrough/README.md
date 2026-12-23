@@ -61,6 +61,7 @@ Each step shows the request, what was cut, what was protected and what changed i
 
 ## 9. Evolution — `bull-evolve`
 **Data, 8 weeks:** reserve 171 of 180 customers, favorites 2, export of personal data 1, no-shows 3%.
+**Priority met:** reserving takes 22 s, so it leaves the list; the slot stays open until there is evidence.
 **Frozen:** order history, little used, keeps working.
 **Retired:** favorites, only because the owner asked, with 14 days' notice.
 **Kept despite low use:** data export (legal).

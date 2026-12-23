@@ -1,6 +1,6 @@
 ---
 name: dissect-the-bull
-description: "Start here when asked to simplify, declutter, slim down or delete things from a whole product or app, to review it entirely, to plan a new app, or to say what comes next. PT: dissecar o touro, simplificar o app, app inchado, revisar o app inteiro, onde estamos no método, o que dá para tirar. Not for bug fixes, code refactoring, or work clearly inside one phase (use that bull- skill)."
+description: "Start here when asked to simplify, declutter, slim down or delete things from a whole product or app, to review it entirely, to plan a new app, or to say what comes next, such as after a priority is done. PT: dissecar o touro, simplificar o app, app inchado, revisar o app inteiro, onde estamos no método, terminei a prioridade e agora, o que dá para tirar. Not for bug fixes, code refactoring, or work clearly inside one phase (use that bull- skill)."
 license: MIT
 ---
 
@@ -21,6 +21,15 @@ Adding became free with AI. Removing still costs understanding. This skill runs 
    - *Skeleton*: main action, critical rules, data integrity, security, accessibility, privacy, legal duties, minimum observability. Never cut without a recorded human decision and a rollback plan.
 5. **Bull test**, answered in writing: Does the essence fit in one sentence? Can the person complete the main action unaided? Is it efficient, practical, intuitive? What breaks with one more cut? What was protected on purpose, and why? Which number will prove the cut right or wrong? If it fails, restore only the missing piece.
 6. **Record** every relevant cut in `BULL.md`. When you report cuts, name each one's layer.
+
+## Priority cycle
+
+A priority is what you want to reach now; the skeleton is what must stay true. A permanent guarantee (data protected, numbers never wrong) goes in the skeleton, not in a slot.
+
+- Each priority has a "done when" someone can check. If one lacks it, propose it.
+- When it is met, show the evidence and ask. Once confirmed, move it to History. What was built is maintained; add to the skeleton what must never break.
+- Open slot: list up to 10 candidates (parked items whose return condition happened, new requests), recommend one with its evidence, and let the person choose. An empty slot is fine.
+- Never a fourth. Something urgent swaps one out, which is parked with a return condition. Bug and security fixes take no slot.
 
 ## Live products: freeze before you cut
 
@@ -45,7 +54,7 @@ Do not propose removing features, data, routes or integrations in use; report lo
 ## BULL.md
 
 The project's shared memory, at its root. It records decisions, never code or file copies; version control is the rollback. Under its title, keep this line: "Agents: before removing or weakening anything in section 6, change nothing, state the consequence and wait for the person to confirm." Read it first and never rebuild it from memory. If it disagrees with the code, show the difference and ask which is right. If it is missing and the work is more than trivial, create it with these sections, filling only what you actually know:
-1 Essence, 2 User and context, 3 Main action, 4 Three priorities, 5 Out of scope, 6 Skeleton, 7 Phase map, 8 Cuts (what | layer | phase, date | reason | accepted risk | returns when | approved by), 9 Parked and frozen (item | parked or frozen | reason | returns when), 10 Risks and assumptions, 11 Metrics, 12 History.
+1 Essence, 2 User and context, 3 Main action, 4 Priorities (up to 3, each with done when), 5 Out of scope, 6 Skeleton, 7 Phase map, 8 Cuts (what | layer | phase, date | reason | accepted risk | returns when | approved by), 9 Parked and frozen (item | parked or frozen | reason | returns when), 10 Risks and assumptions, 11 Metrics, 12 History.
 
 No secrets or unneeded personal data. Past about 200 lines, move old history to `BULL-history.md`. A bug fix or small change needs no ritual: respect the skeleton and the parked list, and move on. Talk and write in the person's language.
 <!-- bull:protocol:end -->

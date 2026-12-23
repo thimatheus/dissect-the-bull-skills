@@ -22,6 +22,15 @@ On a live product the default is to freeze, not to remove.
 5. **Bull test**, answered in writing: Does the essence fit in one sentence? Can the person complete the main action unaided? Is it efficient, practical, intuitive? What breaks with one more cut? What was protected on purpose, and why? Which number will prove the cut right or wrong? If it fails, restore only the missing piece.
 6. **Record** every relevant cut in `BULL.md`. When you report cuts, name each one's layer.
 
+## Priority cycle
+
+A priority is what you want to reach now; the skeleton is what must stay true. A permanent guarantee (data protected, numbers never wrong) goes in the skeleton, not in a slot.
+
+- Each priority has a "done when" someone can check. If one lacks it, propose it.
+- When it is met, show the evidence and ask. Once confirmed, move it to History. What was built is maintained; add to the skeleton what must never break.
+- Open slot: list up to 10 candidates (parked items whose return condition happened, new requests), recommend one with its evidence, and let the person choose. An empty slot is fine.
+- Never a fourth. Something urgent swaps one out, which is parked with a return condition. Bug and security fixes take no slot.
+
 ## Live products: freeze before you cut
 
 When people already use the product, the method decides what gets effort, not what survives. For what falls outside the 3 priorities, in this order:
@@ -45,7 +54,7 @@ Do not propose removing features, data, routes or integrations in use; report lo
 ## BULL.md
 
 The project's shared memory, at its root. It records decisions, never code or file copies; version control is the rollback. Under its title, keep this line: "Agents: before removing or weakening anything in section 6, change nothing, state the consequence and wait for the person to confirm." Read it first and never rebuild it from memory. If it disagrees with the code, show the difference and ask which is right. If it is missing and the work is more than trivial, create it with these sections, filling only what you actually know:
-1 Essence, 2 User and context, 3 Main action, 4 Three priorities, 5 Out of scope, 6 Skeleton, 7 Phase map, 8 Cuts (what | layer | phase, date | reason | accepted risk | returns when | approved by), 9 Parked and frozen (item | parked or frozen | reason | returns when), 10 Risks and assumptions, 11 Metrics, 12 History.
+1 Essence, 2 User and context, 3 Main action, 4 Priorities (up to 3, each with done when), 5 Out of scope, 6 Skeleton, 7 Phase map, 8 Cuts (what | layer | phase, date | reason | accepted risk | returns when | approved by), 9 Parked and frozen (item | parked or frozen | reason | returns when), 10 Risks and assumptions, 11 Metrics, 12 History.
 
 No secrets or unneeded personal data. Past about 200 lines, move old history to `BULL-history.md`. A bug fix or small change needs no ritual: respect the skeleton and the parked list, and move on. Talk and write in the person's language.
 <!-- bull:protocol:end -->
@@ -55,7 +64,7 @@ No secrets or unneeded personal data. Past about 200 lines, move old history to 
 
 ## Process
 1. Measure real use of the main action and each kept feature. State period and source. Low use does not mean useless: check rare but critical (export, account deletion, recovery) and users who depend on it, including assistive technology users.
-2. List up to 10 candidates for effort. Prioritize 3 by evidence. Everything else in use is frozen, and recorded as such when it is worth naming.
+2. Check which priorities are met and run the Priority cycle. List up to 10 candidates for the open slots and recommend by evidence. Everything else in use is frozen, and recorded as such when it is worth naming.
 3. Retire only what the person asks to remove. Then: who is affected, notice, deadline, data export, rollback, and approval before removing. If usage is low and they did not ask, report the number and recommend freezing.
 4. Pay debt that hurts (slows changes, causes incidents). Refuse imagined debt.
 5. Review parked and frozen items: did a return condition happen? Does a frozen item now serve a priority?
@@ -80,4 +89,4 @@ After: one fix to slow order loading gets the effort, referrals stays parked, fa
 
 ## Exit criterion
 
-3 priorities chosen from evidence, the rest frozen or parked, nothing in use removed unless the person asked and approved, next dissection dated.
+Met priorities closed, up to 3 open ones each with a done when, the rest frozen or parked, nothing in use removed unless the person asked and approved, next dissection dated.

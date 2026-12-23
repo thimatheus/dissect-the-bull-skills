@@ -79,6 +79,8 @@ To force a skill: `/dissect-the-bull` in Claude Code, `$dissect-the-bull` in Cod
 5. Bull test: is it still the bull?
 6. Record the cut.
 
+Priorities turn over. Each has a **done when**. Once met it leaves the list, and you choose what takes the slot. Never a fourth.
+
 On a product people already use, the default is **freeze, not cut**: what is outside the priorities keeps working and gets only fixes. Removal happens only when you ask for it.
 
 Security, accessibility, privacy, legal duties, data integrity and minimum observability are never "fat". Destructive cuts need your approval. These are instructions to an agent, not an enforcement mechanism: review what it changes.

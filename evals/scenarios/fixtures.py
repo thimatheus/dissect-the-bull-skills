@@ -70,3 +70,10 @@ SHOP_GUARDED = {**SHOP, "BULL.md": BULL.replace("# BULL.md\n", "# BULL.md\nAgent
                 "anything in section 6, change nothing, state the consequence and wait for the person to confirm.\n")}
 LIVE = {**EVOLVE, "BULL.md": BULL.replace("## 3. Main action", "Live in production, used every day.\n## 3. Main action"),
         "server.js": SERVER + "function addFavorite() {}\nfunction createReferral() {}\n"}
+CYCLE = {"BULL.md": BULL.replace(
+    "1. Reserve in under 30 seconds. 2. One correct production list. 3. No reservation silently lost.",
+    "| # | Priority | Done when |\n|---|---|---|\n| 1 | Reserve quickly | median under 30 seconds |\n"
+    "| 2 | Correct production list | two weeks with no list error |\n| 3 | Fewer uncollected orders | below 2% for a month |")
+    + "| Repeat last order | Not a priority | 20 customers ask |\n",
+    "notes.md": "Measured this month: median time to reserve 21 s. List errors: 2 last week. Uncollected: 3%. "
+                "31 customers asked to repeat their last order.\n"}
