@@ -117,6 +117,7 @@ Limites conhecidos:
 - Codex, Gemini e Claude Code limitam o texto de descrições que carregam. Com muitas outras skills, algumas podem ser encurtadas ou omitidas.
 - O Gemini CLI pede consentimento ao ativar uma skill.
 - O `install.ps1` passa no CI em Windows, com PowerShell 7 e Windows PowerShell 5.1.
+- O `install.sh` passa no CI em Linux e macOS.
 
 Outros instaladores (`npx skills add`, `gh skill install`) leem este formato, mas o comportamento deles com este repositório não foi verificado a partir do GitHub.
 
